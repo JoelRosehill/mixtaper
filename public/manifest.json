@@ -1,0 +1,15 @@
+{
+  "short_name": "MixTaper",
+  "name": "MixTaper Studio",
+  "icons": [
+    {
+      "src": "studio-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#182023",
+  "background_color": "#101417"
+}

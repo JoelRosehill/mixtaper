@@ -1,0 +1,48 @@
+{
+  "name": "mixtape-maker",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^13.5.0",
+    "concurrently": "^10.0.5",
+    "express": "^5.2.1",
+    "lucide-react": "^1.11.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-scripts": "5.0.1",
+    "wavesurfer.js": "^7.12.6",
+    "web-audio-beat-detector": "^8.2.36",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "concurrently -k -n api,web -c magenta,green \"npm:server\" \"npm:web\"",
+    "web": "react-scripts start",
+    "server": "node server/index.js",
+    "setup:spotdl": "powershell -ExecutionPolicy Bypass -File scripts/setup-spotdl.ps1",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "test:server": "node --test server/*.test.js",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
