@@ -1,4 +1,17 @@
-# MixTaper
+<h1 align="center">MixTaper</h1>
+
+<p align="center">
+  <em>A browser cassette recording sequencer: import a playlist, plan the tape, match levels and export WAV.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/frontend-react-20232a?style=flat-square&labelColor=0a0a0a&logo=react&logoColor=white">
+  <img src="https://img.shields.io/badge/audio-web%20audio-8a8a8a?style=flat-square&labelColor=0a0a0a">
+  <img src="https://img.shields.io/badge/import-spotdl-1db954?style=flat-square&labelColor=0a0a0a">
+  <img src="https://img.shields.io/badge/export-wav-c89b6a?style=flat-square&labelColor=0a0a0a">
+</p>
+
+---
 
 MixTaper is a browser-based cassette recording sequencer with local Spotify playlist importing powered by [spotDL](https://github.com/spotDL/spotify-downloader).
 
